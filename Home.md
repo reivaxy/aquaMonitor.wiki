@@ -6,11 +6,11 @@ The goal is to monitor and alert by SMS when there is a light, heat or water lev
 
 Most features can be set by sending an SMS to it, and it will send an SMS back:
 
-<img src="http://adgjm.eu/img/aquaMonSms.png" width=256 alt="Controlled by SMS"/>
+<img src="http://adgjm.eu/img/github/aquaMonSms.png" width=256 alt="Controlled by SMS"/>
 
 
 Here is the current prototype:
 
-<img src="http://adgjm.eu/img/aquaMonitor-1024.jpg" width=256 alt="Prototype aquaMonitor"/>
+<img src="http://adgjm.eu/img/github/aquaMonitor-1024.jpg" width=256 alt="Prototype aquaMonitor"/>
 
 Drop me a line if you are interested.
